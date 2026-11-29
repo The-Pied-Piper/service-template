@@ -5,6 +5,8 @@ is listed under "Manual steps".
 
 ## Unreleased
 
+- `lifespan` in `app/main.py` is typed `AsyncGenerator[None]`; editors flag `AsyncIterator[None]` under
+  `@asynccontextmanager` as deprecated. No behaviour change.
 - Scheduled jobs: tasks (use cases with `run()`) are paired with a name and cron schedule in
   `app/scheduled_jobs.py`; a runner in `application/scheduling`, a `run-due-jobs` command that
   runs what is due and records the last run of each job in a `job_runs` table.
