@@ -410,7 +410,7 @@ repository.
 ```
 openapi/openapi.yml      example contract; a service replaces this
 Dockerfile               dev target (tooling, git, ssh, gh, psql, bind mount), prod (slim), and the job runner target jobs
-compose.yaml             app + postgres:16 (.env.example lists the knobs)
+compose.yaml             app + postgres:19 (.env.example lists the knobs)
 requirements*.txt        pinned versions: runtime, tooling, and tools/service_gen/ (generator); compiled with uv (see the header of requirements.txt)
 requirements*.in         the loose lists those are compiled from
 pyproject.toml           ruff / mypy / pytest config only
